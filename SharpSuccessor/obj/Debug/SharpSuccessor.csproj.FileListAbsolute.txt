@@ -1,0 +1,7 @@
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\bin\Debug\SharpSuccessor.exe.config
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\bin\Debug\SharpSuccessor.exe
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\bin\Debug\SharpSuccessor.pdb
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\obj\Debug\SharpSuccessor.csproj.AssemblyReference.cache
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\obj\Debug\SharpSuccessor.csproj.CoreCompileInputs.cache
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\obj\Debug\SharpSuccessor.exe
+C:\Users\thoma\Desktop\SharpSuccessor-master\SharpSuccessor\obj\Debug\SharpSuccessor.pdb
